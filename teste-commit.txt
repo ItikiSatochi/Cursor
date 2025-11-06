@@ -1,0 +1,7 @@
+Este é um teste simples de commit.
+
+Data: 06/11/2025
+Objetivo: Verificar se o commit está funcionando corretamente.
+
+Se você está lendo isso, o arquivo foi criado com sucesso!
+
