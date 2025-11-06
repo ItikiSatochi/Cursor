@@ -1,0 +1,17 @@
+Arquivo de Teste - Git e GitHub
+================================
+
+Este arquivo foi criado em: 06/11/2025
+
+Objetivo: Testar se o Git está funcionando corretamente.
+
+Se você está vendo este arquivo no GitHub, significa que:
+✓ O repositório foi criado com sucesso
+✓ O Git está funcionando
+✓ O push para o GitHub funcionou
+
+Próximos passos:
+1. Fazer commit deste arquivo
+2. Fazer push para o GitHub
+3. Verificar no GitHub se apareceu
+
